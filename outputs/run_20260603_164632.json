@@ -1,0 +1,383 @@
+{
+  "question": "Which patents are about sensor?",
+  "template_id": "patents_by_technology",
+  "parameters": {
+    "technology": "sensor"
+  },
+  "sparql_query": "\nPREFIX onto: <http://example.org/ontology/>\nPREFIX res: <http://example.org/resource/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?patent ?title ?technology ?technologyLabel\nWHERE {\n    ?patent a onto:Patent ;\n            onto:hasTitle ?title ;\n            onto:hasTechnology ?technology .\n\n    OPTIONAL {\n        ?technology rdfs:label ?technologyLabel .\n    }\n\n    FILTER (\n        CONTAINS(LCASE(STR(?technology)), LCASE(\"sensor\"))\n        ||\n        CONTAINS(LCASE(STR(?technologyLabel)), LCASE(\"sensor\"))\n    )\n}\nORDER BY ?title\nLIMIT 20\n",
+  "raw_result": {
+    "head": {
+      "vars": [
+        "patent",
+        "title",
+        "technology",
+        "technologyLabel"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457264"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Abnormality detection device"
+          },
+          "technology": {
+            "type": "uri",
+            "value": "http://example.org/resource/Technology_sensor"
+          },
+          "technologyLabel": {
+            "type": "literal",
+            "value": "sensor"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10459069"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Airborne equipment for detecting shootings and assisting\n            piloting"
+          },
+          "technology": {
+            "type": "uri",
+            "value": "http://example.org/resource/Technology_sensor"
+          },
+          "technologyLabel": {
+            "type": "literal",
+            "value": "sensor"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457205"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Assisted trailer alignment system"
+          },
+          "technology": {
+            "type": "uri",
+            "value": "http://example.org/resource/Technology_sensor"
+          },
+          "technologyLabel": {
+            "type": "literal",
+            "value": "sensor"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457263"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Brake adjustment detection using WSS based thermal measurement"
+          },
+          "technology": {
+            "type": "uri",
+            "value": "http://example.org/resource/Technology_sensor"
+          },
+          "technologyLabel": {
+            "type": "literal",
+            "value": "sensor"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457236"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Capacitive seat occupancy detection and classification system"
+          },
+          "technology": {
+            "type": "uri",
+            "value": "http://example.org/resource/Technology_sensor"
+          },
+          "technologyLabel": {
+            "type": "literal",
+            "value": "sensor"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10462882"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Control system with occupancy sensing"
+          },
+          "technology": {
+            "type": "uri",
+            "value": "http://example.org/resource/Technology_sensor"
+          },
+          "technologyLabel": {
+            "type": "literal",
+            "value": "sensor"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10458174"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Door closing system"
+          },
+          "technology": {
+            "type": "uri",
+            "value": "http://example.org/resource/Technology_sensor"
+          },
+          "technologyLabel": {
+            "type": "literal",
+            "value": "sensor"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457277"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Driver assistance system"
+          },
+          "technology": {
+            "type": "uri",
+            "value": "http://example.org/resource/Technology_sensor"
+          },
+          "technologyLabel": {
+            "type": "literal",
+            "value": "sensor"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10460182"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Driver assistance system and control method thereof"
+          },
+          "technology": {
+            "type": "uri",
+            "value": "http://example.org/resource/Technology_sensor"
+          },
+          "technologyLabel": {
+            "type": "literal",
+            "value": "sensor"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10460605"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Driver assistance system for a motor vehicle"
+          },
+          "technology": {
+            "type": "uri",
+            "value": "http://example.org/resource/Technology_sensor"
+          },
+          "technologyLabel": {
+            "type": "literal",
+            "value": "sensor"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10462372"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Imaging device, imaging system, and imaging method"
+          },
+          "technology": {
+            "type": "uri",
+            "value": "http://example.org/resource/Technology_sensor"
+          },
+          "technologyLabel": {
+            "type": "literal",
+            "value": "sensor"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457327"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Method and system of assisting a driver of a vehicle"
+          },
+          "technology": {
+            "type": "uri",
+            "value": "http://example.org/resource/Technology_sensor"
+          },
+          "technologyLabel": {
+            "type": "literal",
+            "value": "sensor"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10458798"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Method for sensing interior spaces to auto-generate a navigational\n            map"
+          },
+          "technology": {
+            "type": "uri",
+            "value": "http://example.org/resource/Technology_sensor"
+          },
+          "technologyLabel": {
+            "type": "literal",
+            "value": "sensor"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_RE047674"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Methods and apparatus for adjusting heading direction in a navigation\n            system"
+          },
+          "technology": {
+            "type": "uri",
+            "value": "http://example.org/resource/Technology_sensor"
+          },
+          "technologyLabel": {
+            "type": "literal",
+            "value": "sensor"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10458821"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Mounting structure for a peripheral information detection sensor used in a\n            vehicle including an automatic driving system"
+          },
+          "technology": {
+            "type": "uri",
+            "value": "http://example.org/resource/Technology_sensor"
+          },
+          "technologyLabel": {
+            "type": "literal",
+            "value": "sensor"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457294"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Neural network based safety monitoring system for autonomous\n            vehicles"
+          },
+          "technology": {
+            "type": "uri",
+            "value": "http://example.org/resource/Technology_sensor"
+          },
+          "technologyLabel": {
+            "type": "literal",
+            "value": "sensor"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457527"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Operation device for manual control of a load suspended in the operation\n            device"
+          },
+          "technology": {
+            "type": "uri",
+            "value": "http://example.org/resource/Technology_sensor"
+          },
+          "technologyLabel": {
+            "type": "literal",
+            "value": "sensor"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10460181"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Processing of sensor data for a driver assistance system"
+          },
+          "technology": {
+            "type": "uri",
+            "value": "http://example.org/resource/Technology_sensor"
+          },
+          "technologyLabel": {
+            "type": "literal",
+            "value": "sensor"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10459443"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Semi-autonomous farm transport vehicle for picked produce"
+          },
+          "technology": {
+            "type": "uri",
+            "value": "http://example.org/resource/Technology_sensor"
+          },
+          "technologyLabel": {
+            "type": "literal",
+            "value": "sensor"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10459319"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Sensor bracket"
+          },
+          "technology": {
+            "type": "uri",
+            "value": "http://example.org/resource/Technology_sensor"
+          },
+          "technologyLabel": {
+            "type": "literal",
+            "value": "sensor"
+          }
+        }
+      ]
+    }
+  },
+  "final_answer": "The patents about sensor are:\n- Abnormality detection device\n- Airborne equipment for detecting shootings and assisting piloting\n- Assisted trailer alignment system\n- Brake adjustment detection using WSS based thermal measurement\n- Capacitive seat occupancy detection and classification system\n- Control system with occupancy sensing\n- Door closing system\n- Driver assistance system\n- Driver assistance system and control method thereof\n- Driver assistance system for a motor vehicle\n- Imaging device, imaging system, and imaging method\n- Method and system of assisting a driver of a vehicle\n- Method for sensing interior spaces to auto-generate a navigational map\n- Methods and apparatus for adjusting heading direction in a navigation system\n- Mounting structure for a peripheral information detection sensor used in a vehicle including an automatic driving system\n- Neural network based safety monitoring system for autonomous vehicles\n- Operation device for manual control of a load suspended in the operation device\n- Processing of sensor data for a driver assistance system\n- Semi-autonomous farm transport vehicle for picked produce\n- Sensor bracket"
+}

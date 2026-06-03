@@ -1,0 +1,219 @@
+{
+  "question": "Show all patents.",
+  "template_id": "list_patents",
+  "parameters": {},
+  "sparql_query": "\nPREFIX onto: <http://example.org/ontology/>\nPREFIX res: <http://example.org/resource/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?patent ?title\nWHERE {\n    ?patent a onto:Patent ;\n            onto:hasTitle ?title ;\n}\nLIMIT 20\n",
+  "raw_result": {
+    "head": {
+      "vars": [
+        "patent",
+        "title"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457214"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Method for folding in a motor vehicle exterior mirror"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457213"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Door mirror device and door mirror device manufacturing method"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10459319"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Sensor bracket"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10461677"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Vehicle-power-generator control apparatus and control method\n            thereof"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10461868"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Systems and methods for reducing undesirable behaviors in RF\n            communications"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10458161"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Inside handle support member for vehicle door"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457160"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Power control device for vehicle"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457257"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Driving support apparatus and driving support method"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10460530"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Localization of transaction of tags"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10462226"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Method for detecting fraudulent frame sent over an in-vehicle network\n            system"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457189"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Expandable compact camping trailer"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10460730"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Announcement signaling on board an aircraft"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457237"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Device and method for providing an activation voltage for a safety unit for a\n            vehicle, and safety device"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457238"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Impact absorber"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457421"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Drone docking station and delivery system"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10460394"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Autonomous or partially autonomous motor vehicles with automated risk-controlled\n            systems and corresponding method thereof"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457209"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Vehicle vision system with multi-paned view"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457208"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Vehicle passenger sensing and reporting system"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_D0864823"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Rear door panel for an automobile"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10459504"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Telematics service buttons integrated with infotainment system using an\n            uninterrupted power supply with optmized consumption"
+          }
+        }
+      ]
+    }
+  },
+  "final_answer": "Here are the patents:\n* Method for folding in a motor vehicle exterior mirror\n* Door mirror device and door mirror device manufacturing method\n* Sensor bracket\n* Vehicle-power-generator control apparatus and control method thereof\n* Systems and methods for reducing undesirable behaviors in RF communications\n* Inside handle support member for vehicle door\n* Power control device for vehicle\n* Driving support apparatus and driving support method\n* Localization of transaction of tags\n* Method for detecting fraudulent frame sent over an in-vehicle network system\n* Expandable compact camping trailer\n* Announcement signaling on board an aircraft\n* Device and method for providing an activation voltage for a safety unit for a vehicle, and safety device\n* Impact absorber\n* Drone docking station and delivery system\n* Autonomous or partially autonomous motor vehicles with automated risk-controlled systems and corresponding method thereof\n* Vehicle vision system with multi-paned view\n* Vehicle passenger sensing and reporting system\n* Rear door panel for an automobile\n* Telematics service buttons integrated with infotainment system using an uninterrupted power supply with optmized consumption"
+}

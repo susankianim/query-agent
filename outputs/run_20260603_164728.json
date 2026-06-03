@@ -1,0 +1,27 @@
+{
+  "question": "How many patents are about sensor?",
+  "template_id": "count_patents_by_technology",
+  "parameters": {
+    "technology": "sensor"
+  },
+  "sparql_query": "\nPREFIX onto: <http://example.org/ontology/>\nPREFIX res: <http://example.org/resource/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\n\nSELECT (COUNT(DISTINCT ?patent) AS ?count)\nWHERE {\n    ?patent a onto:Patent ;\n            onto:hasTechnology ?technology .\n\n    OPTIONAL {\n        ?technology rdfs:label ?technologyLabel .\n    }\n\n    FILTER (\n        CONTAINS(LCASE(STR(?technology)), LCASE(\"sensor\"))\n        ||\n        CONTAINS(LCASE(STR(?technologyLabel)), LCASE(\"sensor\"))\n    )\n}\n",
+  "raw_result": {
+    "head": {
+      "vars": [
+        "count"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "count": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "value": "31"
+          }
+        }
+      ]
+    }
+  },
+  "final_answer": "There are 31 patents about sensor."
+}

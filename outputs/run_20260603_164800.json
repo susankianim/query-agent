@@ -1,0 +1,59 @@
+{
+  "question": "Who invented Vehicle extreme temperature safety systems and methods?",
+  "template_id": "find_inventors_by_patent_title",
+  "parameters": {
+    "title": "Vehicle extreme temperature safety systems and methods"
+  },
+  "sparql_query": "\nPREFIX onto: <http://example.org/ontology/>\nPREFIX res: <http://example.org/resource/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?patent ?title ?inventor ?inventorName\nWHERE {\n    ?patent a onto:Patent ;\n            onto:hasTitle ?title ;\n            onto:hasInventor ?inventor .\n\n    OPTIONAL {\n        ?inventor rdfs:label ?inventorName .\n    }\n\n    FILTER (CONTAINS(LCASE(STR(?title)), LCASE(\"Vehicle extreme temperature safety systems and methods\")))\n}\nORDER BY ?inventorName\nLIMIT 20\n",
+  "raw_result": {
+    "head": {
+      "vars": [
+        "patent",
+        "title",
+        "inventor",
+        "inventorName"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457113"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Vehicle extreme temperature safety systems and methods"
+          },
+          "inventor": {
+            "type": "uri",
+            "value": "http://example.org/resource/Inventor_Gihan_Jayasundera"
+          },
+          "inventorName": {
+            "type": "literal",
+            "value": "Gihan Jayasundera"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457113"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Vehicle extreme temperature safety systems and methods"
+          },
+          "inventor": {
+            "type": "uri",
+            "value": "http://example.org/resource/Inventor_Nayana_Jayasundera"
+          },
+          "inventorName": {
+            "type": "literal",
+            "value": "Nayana Jayasundera"
+          }
+        }
+      ]
+    }
+  },
+  "final_answer": "The inventors of \"Vehicle extreme temperature safety systems and methods\" are Gihan Jayasundera and Nayana Jayasundera."
+}

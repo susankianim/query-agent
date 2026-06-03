@@ -1,0 +1,322 @@
+{
+  "question": "Which patents were filed after 2017?",
+  "template_id": "patents_after_year",
+  "parameters": {
+    "year": "2017"
+  },
+  "sparql_query": "\nPREFIX onto: <http://example.org/ontology/>\nPREFIX res: <http://example.org/resource/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\n\nSELECT ?patent ?title ?filedOn\nWHERE {\n    ?patent a onto:Patent ;\n            onto:hasTitle ?title ;\n            onto:filedOn ?filedOn .\n\n    FILTER (?filedOn > \"2017-12-31\"^^xsd:date)\n}\nORDER BY ?filedOn\nLIMIT 20\n",
+  "raw_result": {
+    "head": {
+      "vars": [
+        "patent",
+        "title",
+        "filedOn"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10460635"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Deployable tape establishing visibility in field environments"
+          },
+          "filedOn": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#date",
+            "value": "2018-01-01"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_D0864842"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Driver information module or replica thereof"
+          },
+          "filedOn": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#date",
+            "value": "2018-01-03"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_D0864907"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Wireless speaker system with cover"
+          },
+          "filedOn": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#date",
+            "value": "2018-01-09"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10458538"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Control apparatus"
+          },
+          "filedOn": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#date",
+            "value": "2018-01-10"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10460614"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Methods system for real-time assessment and assistance of reduced engine taxi\n            operations for an aircraft"
+          },
+          "filedOn": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#date",
+            "value": "2018-01-11"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10460281"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Delivery vehicle including an unmanned aerial vehicle support\n            mechanism"
+          },
+          "filedOn": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#date",
+            "value": "2018-01-12"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457104"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Tow loop positioning systems and method"
+          },
+          "filedOn": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#date",
+            "value": "2018-01-16"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10460703"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Display control apparatus, display control method, and camera monitoring\n            system"
+          },
+          "filedOn": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#date",
+            "value": "2018-01-24"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10460185"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Roadside image tracking system"
+          },
+          "filedOn": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#date",
+            "value": "2018-01-30"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457233"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Adjustment brackets and adjustment bracket assemblies"
+          },
+          "filedOn": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#date",
+            "value": "2018-02-06"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10461858"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Vehicle communications using visible light communications"
+          },
+          "filedOn": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#date",
+            "value": "2018-02-08"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_D0864804"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Front bumper for a vehicle"
+          },
+          "filedOn": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#date",
+            "value": "2018-02-21"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_D0865247"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Roof light for a vehicle"
+          },
+          "filedOn": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#date",
+            "value": "2018-02-21"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10460577"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Directed alert notification by autonomous-driving vehicle"
+          },
+          "filedOn": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#date",
+            "value": "2018-02-28"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457238"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Impact absorber"
+          },
+          "filedOn": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#date",
+            "value": "2018-03-01"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_D0864802"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Vehicle grille"
+          },
+          "filedOn": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#date",
+            "value": "2018-03-01"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457192"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Load securing bag for a pickup truck"
+          },
+          "filedOn": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#date",
+            "value": "2018-03-06"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10457205"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Assisted trailer alignment system"
+          },
+          "filedOn": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#date",
+            "value": "2018-03-08"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10458803"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Route planning based on environmental conditions"
+          },
+          "filedOn": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#date",
+            "value": "2018-03-09"
+          }
+        },
+        {
+          "patent": {
+            "type": "uri",
+            "value": "http://example.org/resource/Patent_10461678"
+          },
+          "title": {
+            "type": "literal",
+            "value": "Methods and systems for determining when to apply an adaptative thermal\n            compensation in an operating region of a motor"
+          },
+          "filedOn": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#date",
+            "value": "2018-03-19"
+          }
+        }
+      ]
+    }
+  },
+  "final_answer": "The patents filed after 2017 are:\n*   \"Deployable tape establishing visibility in field environments\" (filed on 2018-01-01)\n*   \"Driver information module or replica thereof\" (filed on 2018-01-03)\n*   \"Wireless speaker system with cover\" (filed on 2018-01-09)\n*   \"Control apparatus\" (filed on 2018-01-10)\n*   \"Methods system for real-time assessment and assistance of reduced engine taxi operations for an aircraft\" (filed on 2018-01-11)\n*   \"Delivery vehicle including an unmanned aerial vehicle support mechanism\" (filed on 2018-01-12)\n*   \"Tow loop positioning systems and method\" (filed on 2018-01-16)\n*   \"Display control apparatus, display control method, and camera monitoring system\" (filed on 2018-01-24)\n*   \"Roadside image tracking system\" (filed on 2018-01-30)\n*   \"Adjustment brackets and adjustment bracket assemblies\" (filed on 2018-02-06)\n*   \"Vehicle communications using visible light communications\" (filed on 2018-02-08)\n*   \"Front bumper for a vehicle\" (filed on 2018-02-21)\n*   \"Roof light for a vehicle\" (filed on 2018-02-21)\n*   \"Directed alert notification by autonomous-driving vehicle\" (filed on 2018-02-28)\n*   \"Impact absorber\" (filed on 2018-03-01)\n*   \"Vehicle grille\" (filed on 2018-03-01)\n*   \"Load securing bag for a pickup truck\" (filed on 2018-03-06)\n*   \"Assisted trailer alignment system\" (filed on 2018-03-08)\n*   \"Route planning based on environmental conditions\" (filed on 2018-03-09)\n*   \"Methods and systems for determining when to apply an adaptative thermal compensation in an operating region of a motor\" (filed on 2018-03-19)"
+}

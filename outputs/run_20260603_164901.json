@@ -1,0 +1,27 @@
+{
+  "question": "چند پتنت دربارۀ دوربین داریم؟",
+  "template_id": "count_patents_by_technology",
+  "parameters": {
+    "technology": "camera"
+  },
+  "sparql_query": "\nPREFIX onto: <http://example.org/ontology/>\nPREFIX res: <http://example.org/resource/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\n\nSELECT (COUNT(DISTINCT ?patent) AS ?count)\nWHERE {\n    ?patent a onto:Patent ;\n            onto:hasTechnology ?technology .\n\n    OPTIONAL {\n        ?technology rdfs:label ?technologyLabel .\n    }\n\n    FILTER (\n        CONTAINS(LCASE(STR(?technology)), LCASE(\"camera\"))\n        ||\n        CONTAINS(LCASE(STR(?technologyLabel)), LCASE(\"camera\"))\n    )\n}\n",
+  "raw_result": {
+    "head": {
+      "vars": [
+        "count"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "count": {
+            "type": "literal",
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "value": "19"
+          }
+        }
+      ]
+    }
+  },
+  "final_answer": "تعداد 19 پتنت دربارۀ دوربین وجود دارد."
+}
